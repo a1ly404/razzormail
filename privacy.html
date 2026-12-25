@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chip Chat Assistant — Privacy Policy</title>
+    <meta name="description" content="Privacy policy for the Chip Chat Assistant: what the assistant processes, what it never stores, and how your data is isolated.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: #0a0a0f;
+            color: #f9fafb;
+            line-height: 1.7;
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 48px 24px 96px;
+        }
+        h1 { font-size: 2rem; margin-bottom: 8px; color: #93c5fd; }
+        h2 { font-size: 1.25rem; margin: 40px 0 12px; color: #e5e7eb; }
+        p, li { color: #cbd5e1; margin-bottom: 10px; }
+        ul { padding-left: 24px; margin-bottom: 14px; }
+        strong { color: #f9fafb; }
+        code { background: #16161d; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; color: #93c5fd; }
+        .meta { color: #6b7280; font-size: 0.9rem; margin-bottom: 32px; }
+        .card { background: #12121a; border: 1px solid #23232e; border-radius: 12px; padding: 20px 24px; margin: 18px 0; }
+        .never { color: #fca5a5; font-weight: 600; }
+        a { color: #93c5fd; }
+        .footer { margin-top: 64px; border-top: 1px solid #23232e; padding-top: 20px; color: #6b7280; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+    <h1>Privacy Policy — Chip Chat Assistant</h1>
+    <p class="meta">Effective: December 24, 2026 · Applies to the Chip Chat Assistant bot on Discord and Open WebUI ("the assistant"), operated by the operator of this deployment.</p>
+
+    <h2>1. What the assistant is</h2>
+    <p>Chip Chat Assistant is a <strong>self-hosted personal assistant</strong>. It runs on hardware controlled by the operator of this deployment, connects to your Discord server (and optionally your Open WebUI instance), and answers questions, takes notes, checks system status, and — only for users whose mailbox is linked by the operator — helps manage email.</p>
+
+    <h2>2. What is processed, and where it lives</h2>
+    <div class="card">
+        <ul>
+            <li><strong>Your chat messages</strong> are processed to answer you. Chat transport and retention are governed by <strong>Discord's own policies</strong> — messages you send in DMs are retained by Discord, not by us. On the operator's server, only <strong>shape-only operational receipts</strong> are kept: timestamps, reply lengths, and cryptographically hashed user identifiers. <strong>No message content is stored there.</strong></li>
+            <li><strong>Your notes and per-user memory</strong> are stored on the operator's server under your identity, only when you ask the assistant to remember something. They are isolated per user — one user's data is never reachable from another user's chat.</li>
+            <li><strong>Mailbox data</strong> (only if the operator links your mailbox): read-only counts and previews are shown to you in your own chat. Deletions you confirm move messages to your mailbox's Trash folder — recoverable by you. The assistant cannot permanently delete mail.</li>
+            <li><strong>Operational logs</strong>: system health and error receipts (no chat content), used to keep the service running.</li>
+        </ul>
+    </div>
+
+    <h2>3. What is <span class="never">never</span> stored or accepted</h2>
+    <div class="card">
+        <ul>
+            <li><span class="never">Passwords, API keys, and tokens</span> — the assistant automatically refuses and never stores or repeats them. If you paste one, rotate it immediately: chat platforms retain what you send.</li>
+            <li><span class="never">Other users' data</span> — cross-user isolation is enforced and adversarially tested. The assistant cannot read, quote, or act on another user's mail, notes, or chats.</li>
+            <li><span class="never">Your credentials through chat</span> — credentials are configured by the operator in the server's environment, never through conversation. The assistant will refuse and ask you to rotate anything credential-shaped you send.</li>
+        </ul>
+    </div>
+
+    <h2>4. Third parties</h2>
+    <ul>
+        <li><strong>Discord</strong> — chat transport and retention of what you send there. See Discord's privacy policy.</li>
+        <li><strong>OpenRouter</strong> — language-model inference runs under <strong>your own OpenRouter key</strong>, billed to you. Prompts are processed under OpenRouter's terms and privacy policy.</li>
+        <li><strong>Your mailbox provider</strong> (only if your mailbox is linked) — mail operations run through your provider's own interface under your credentials.</li>
+    </ul>
+    <p>The assistant never sends your data to any service beyond the three above.</p>
+
+    <h2>5. Retention and deletion</h2>
+    <ul>
+        <li><strong>Chat content</strong>: retained by Discord per their policies; delete your DMs in Discord to remove them there.</li>
+        <li><strong>Notes and per-user memory</strong>: kept until you or the operator delete them. Ask in chat, and they will be purged.</li>
+        <li><strong>Shape-only receipts</strong>: bounded operational logs, kept for service health.</li>
+        <li><strong>Mail deletions</strong>: move messages to your Trash — emptying Trash is your action, in your own mail client.</li>
+    </ul>
+
+    <h2>6. Who can see what</h2>
+    <p>The operator of this deployment administers the service and holds the credentials that connect it to mail and model providers. Cross-user isolation means the assistant will not surface one user's data to another — and the enforcement is tested continuously, not promised.</p>
+
+    <h2>7. Changes</h2>
+    <p>This policy may be updated as the assistant evolves. Material changes will be reflected on this page with a new effective date.</p>
+
+    <h2>8. Contact</h2>
+    <p>Questions, data deletion requests, or anything that looks wrong: message the operator on Discord, or ask the assistant itself — it will tell you what it can and cannot see, honestly, every time.</p>
+
+    <div class="footer">
+        Part of the Chip Chat Assistant documentation · <a href="terms.html">Terms of Service</a>
+    </div>
+</body>
+</html>
