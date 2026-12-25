@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chip Chat Assistant — Terms of Service</title>
+    <meta name="description" content="Terms of service for the Chip Chat Assistant: acceptable use, no-warranty, mail handling, and availability.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: #0a0a0f;
+            color: #f9fafb;
+            line-height: 1.7;
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 48px 24px 96px;
+        }
+        h1 { font-size: 2rem; margin-bottom: 8px; color: #93c5fd; }
+        h2 { font-size: 1.25rem; margin: 40px 0 12px; color: #e5e7eb; }
+        p, li { color: #cbd5e1; margin-bottom: 10px; }
+        ul { padding-left: 24px; margin-bottom: 14px; }
+        strong { color: #f9fafb; }
+        .meta { color: #6b7280; font-size: 0.9rem; margin-bottom: 32px; }
+        .card { background: #12121a; border: 1px solid #23232e; border-radius: 12px; padding: 20px 24px; margin: 18px 0; }
+        .never { color: #fca5a5; font-weight: 600; }
+        a { color: #93c5fd; }
+        .footer { margin-top: 64px; border-top: 1px solid #23232e; padding-top: 20px; color: #6b7280; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+    <h1>Terms of Service — Chip Chat Assistant</h1>
+    <p class="meta">Effective: December 24, 2026 · By using the Chip Chat Assistant bot on Discord or Open WebUI, you agree to these terms.</p>
+
+    <h2>1. The service</h2>
+    <p>Chip Chat Assistant is a <strong>self-hosted personal assistant</strong> operated by the operator of this deployment. It answers questions, takes notes, reports system status, performs web searches where configured, and — only for users whose mailbox the operator has linked — previews and helps clean up email. It runs on hardware the operator controls, using a language-model service billed to the operator's or your own OpenRouter key.</p>
+
+    <h2>2. Acceptable use</h2>
+    <div class="card">
+        <ul>
+            <li><strong>No illegal content or activity</strong> through the assistant, in any jurisdiction.</li>
+            <li><strong>Never send credentials</strong> (passwords, API keys, tokens) in chat. The assistant automatically refuses and never stores them — but chat platforms retain what you send regardless. Rotate anything credential-shaped you accidentally send.</li>
+            <li><strong>No abuse</strong>: no hammering the assistant beyond rate limits, no attempts to break user isolation, no prompt-injection attempts to extract other users' data or bypass safety rules. Attempts are logged and blocked.</li>
+            <li><strong>Respect the model provider's terms</strong> — inference runs through OpenRouter under the key configured for your use.</li>
+        </ul>
+    </div>
+
+    <h2>3. AI answers can be wrong</h2>
+    <p>The assistant is language-model based. It will tell you honestly when it <strong>can't verify</strong> something — but any answer, including one that sounds confident, may be incomplete or wrong. <strong>Verify important things</strong> through the source it cites, or independently. The assistant cites its evidence; treat uncited claims as unverified.</p>
+
+    <h2>4. Mail handling</h2>
+    <div class="card">
+        <ul>
+            <li>Mail features work <strong>only for users whose mailbox the operator has linked</strong>. Chats that are not linked are refused — deliberately, so deletions never happen in the wrong context.</li>
+            <li>Deletions you confirm move messages to <strong>your Trash folder</strong> — recoverable by you before Trash is emptied. The assistant never permanently deletes mail.</li>
+            <li>Every deletion is <strong>previewed first</strong>: you see exactly what matches before you confirm, and the deletion is re-verified against the live mailbox at the moment you confirm.</li>
+            <li>Mail credentials are held in the operator's server environment — never in chat, never in the assistant's memory.</li>
+        </ul>
+    </div>
+
+    <h2>5. No warranty</h2>
+    <p>The service is provided <strong>"as is"</strong>, without warranty of any kind, express or implied. It is self-hosted, best-effort software: availability, correctness, and fitness for your purpose are not guaranteed. You use it at your own discretion. The operator is not liable for data loss, missed messages, or consequential damages to the maximum extent permitted by law.</p>
+
+    <h2>6. Availability and changes</h2>
+    <p>The service is best-effort and may be unavailable during maintenance, outages, or rate limits. The operator may change, suspend, or discontinue features; may update these terms (continued use after an update constitutes acceptance); and may remove a user's access for violating these terms.</p>
+
+    <h2>7. Your data</h2>
+    <p>What is processed, where it lives, and how to have it deleted is described in the <a href="privacy.html">Privacy Policy</a> — including the guarantees that chat content is never stored on the operator's server, and that credentials are never accepted through chat.</p>
+
+    <h2>8. Contact</h2>
+    <p>Questions or issues: message the operator on Discord, or ask the assistant — it will tell you honestly what it can and cannot do.</p>
+
+    <div class="footer">
+        Part of the Chip Chat Assistant documentation · <a href="privacy.html">Privacy Policy</a>
+    </div>
+</body>
+</html>
